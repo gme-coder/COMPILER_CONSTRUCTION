@@ -1,0 +1,16 @@
+int a = 10;
+int b = 5;
+
+int sum = a + b * 2;
+write(sum);
+
+int counter = 1;
+
+while (counter <= 3) {
+    write(counter);
+    counter = counter + 1;
+}
+
+int number = 0;
+read(number);
+write(number);

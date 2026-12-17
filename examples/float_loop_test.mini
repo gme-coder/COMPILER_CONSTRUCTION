@@ -1,0 +1,8 @@
+float counter = 0.5;
+
+while (counter < 3.5) {
+    write(counter);
+    counter = counter + 1.0;
+}
+
+write(99);

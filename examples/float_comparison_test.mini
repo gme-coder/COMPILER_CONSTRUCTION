@@ -1,0 +1,21 @@
+float price = 125.5;
+
+if (price > 100.0) {
+    write(1);
+} else {
+    write(0);
+}
+
+float temperature = 36.5;
+
+if (temperature < 30.0) {
+    write(1);
+} else {
+    write(0);
+}
+
+if (price == 125.5) {
+    write(100);
+} else {
+    write(200);
+}

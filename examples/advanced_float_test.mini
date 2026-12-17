@@ -1,0 +1,13 @@
+int age = 20;
+float bonus = 5.5;
+
+float result = age + bonus;
+write(result);
+
+float x = 4.0 / 2.0;
+float y = x / 3.0;
+write(y);
+
+float number = 0.0;
+read(number);
+write(number);

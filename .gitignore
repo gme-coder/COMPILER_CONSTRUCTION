@@ -1,0 +1,25 @@
+# Compiled executables
+minilang
+parser_test
+semantic_test
+
+# Build directory
+build/
+
+# Generated output
+output/*.asm
+output/*.o
+output/program
+output/my_program
+
+# Temporary files
+*.tmp
+*.log
+
+# Editor files
+*~
+*.swp
+.vscode/
+
+# Unused experimental lexer
+src/lexer2.c

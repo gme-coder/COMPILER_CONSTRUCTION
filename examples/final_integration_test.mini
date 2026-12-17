@@ -1,0 +1,22 @@
+int quantity = 5;
+float price = 12.5;
+
+float total = quantity * price;
+write(total);
+
+if (total >= 50.0) {
+    write(1);
+} else {
+    write(0);
+}
+
+int counter = 1;
+
+while (counter <= 3) {
+    write(counter);
+    counter = counter + 1;
+}
+
+float discount = 2.5;
+float final_price = total - discount;
+write(final_price);

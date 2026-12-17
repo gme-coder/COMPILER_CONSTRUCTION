@@ -1,0 +1,13 @@
+float price = 125.50;
+float tax = 16.5;
+
+float total = price + tax;
+
+write(total);
+
+float first = 10.5;
+float second = 2.0;
+
+float answer = first * second;
+
+write(answer);
